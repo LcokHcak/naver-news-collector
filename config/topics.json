@@ -1,0 +1,22 @@
+{
+  "topics": [
+    {
+      "id": "medical-aesthetics",
+      "name": "医美/医院",
+      "enabled": true,
+      "queries": ["성형외과", "피부과", "미용의료", "보톡스", "필러"]
+    },
+    {
+      "id": "kbeauty",
+      "name": "K-beauty",
+      "enabled": true,
+      "queries": ["K뷰티", "K-beauty", "kbeauty", "화장품"]
+    },
+    {
+      "id": "finance",
+      "name": "金融",
+      "enabled": true,
+      "queries": ["금융", "은행", "증권", "보험", "핀테크"]
+    }
+  ]
+}
